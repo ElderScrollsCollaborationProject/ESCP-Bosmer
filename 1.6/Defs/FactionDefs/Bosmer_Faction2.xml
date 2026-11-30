@@ -17,7 +17,7 @@
         <canSiege>false</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Silvenar</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_BosmerSettlementAlt</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Court of the Silvenar</fixedName>
         <disallowedMemes>

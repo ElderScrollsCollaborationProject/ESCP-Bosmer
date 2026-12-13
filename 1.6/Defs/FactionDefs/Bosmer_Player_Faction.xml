@@ -11,7 +11,7 @@
         <pawnSingular>Bosmer</pawnSingular>
         <pawnsPlural>Bosmer</pawnsPlural>
         <leaderTitle>Treethane</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_BosmerSettlement</factionIconPath>
         <colorSpectrum>
             <li>(0.3, 0.5, 0.2)</li>
         </colorSpectrum>
